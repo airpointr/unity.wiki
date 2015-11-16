@@ -1,5 +1,7 @@
 [Unity Asset](https://github.com/airpointr/unity/wiki/Home)
+* [FAQ](https://github.com/airpointr/unity/wiki/FAQ)
 * [Prefabs](https://github.com/airpointr/unity/wiki/Prefabs)
 * [Scripts](https://github.com/airpointr/unity/wiki/Scripts)
 * [API](https://github.com/airpointr/unity/wiki/API)
 * [Video Tutorials](https://github.com/airpointr/unity/wiki/VideoTutorials)
+* [Issue Tracking](https://github.com/airpointr/unity/wiki/IssueTracking)
