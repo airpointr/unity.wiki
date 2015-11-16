@@ -5,3 +5,4 @@
 * [API](https://github.com/airpointr/unity/wiki/API)
 * [Video Tutorials](https://github.com/airpointr/unity/wiki/VideoTutorials)
 * [Issue Tracking](https://github.com/airpointr/unity/wiki/IssueTracking)
+* [Support](https://github.com/airpointr/unity/wiki/Support)
