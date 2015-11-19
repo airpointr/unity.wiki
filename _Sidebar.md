@@ -5,6 +5,7 @@
   * [Cardboard](https://github.com/airpointr/unity/wiki/Cardboard)
 * [Demos](https://github.com/airpointr/unity/wiki/Demos)
 * [API](https://github.com/airpointr/unity/wiki/API)
+* [Live Preview Texture](https://github.com/airpointr/unity/wiki/LivePreview)
 * [Prefabs](https://github.com/airpointr/unity/wiki/Prefabs)
 * [Scripts](https://github.com/airpointr/unity/wiki/Scripts)
 * [FAQ](https://github.com/airpointr/unity/wiki/FAQ)
