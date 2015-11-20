@@ -7,14 +7,16 @@ AirPointr provides a Texture2D object (see [AirPointr.CameraTexture](http://airp
   <img alt="Virtual Reality" src="http://airpointr.github.io/unity/wiki/Passthrough.png"/>
 </p>
 
-If your application does not need gesture recognition during certain scenarios, you can completely disable gestures recognition for best performance and battery life and only enable the live-preview texture.
-
 ## Enable the preview texture (runtime)
 
 ````c#
 // enable the live-preview texture (no more updates to the Texture2D object)
 AirPointr.PassthroughEnabled = true;
 ```
+
+## Preview texture without AirPointr
+
+If your application does not need gesture recognition during certain scenarios, you can completely disable gestures recognition for best performance and battery life and only enable the live-preview texture.
 
 ## Access the preview-texture
 
