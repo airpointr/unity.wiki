@@ -11,4 +11,5 @@
 * [FAQ](https://github.com/airpointr/unity/wiki/FAQ)
 * [Issue Tracking](https://github.com/airpointr/unity/wiki/IssueTracking)
 * [Support](https://github.com/airpointr/unity/wiki/Support)
+* [License](https://github.com/airpointr/unity/wiki/EULA)
 * [AirPointr Pro](https://github.com/airpointr/unity/wiki/AirPointrPro)
