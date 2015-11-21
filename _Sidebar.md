@@ -1,7 +1,7 @@
 [**Unity Asset**](https://github.com/airpointr/unity/wiki/Home)
 * [Video Tutorials](https://github.com/airpointr/unity/wiki/Video-Tutorials)
   * [No VR](https://github.com/airpointr/unity/wiki/No-Virtual-Reality)
-  * [SAMSUNG/Oculus GearVR](https://github.com/airpointr/unity/wiki/GearVR)
+  * [GearVR](https://github.com/airpointr/unity/wiki/GearVR)
   * [Google Cardboard](https://github.com/airpointr/unity/wiki/Google-Cardboard)
 * [Prefabs](https://github.com/airpointr/unity/wiki/Prefabs)
 * [Editor](https://github.com/airpointr/unity/wiki/InEditor-Support)
