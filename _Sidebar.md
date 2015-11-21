@@ -4,7 +4,7 @@
   * [GearVR](https://github.com/airpointr/unity/wiki/GearVR)
   * [Google Cardboard](https://github.com/airpointr/unity/wiki/Google-Cardboard)
 * [Prefabs](https://github.com/airpointr/unity/wiki/Prefabs)
-* [Editor](https://github.com/airpointr/unity/wiki/InEditor-Support)
+* [In-Editor Support](https://github.com/airpointr/unity/wiki/InEditor-Support)
 * [API](https://github.com/airpointr/unity/wiki/API)
 * [Camera Preview](https://github.com/airpointr/unity/wiki/Live-Preview-Texture)
 * [FAQ](https://github.com/airpointr/unity/wiki/FAQ)
