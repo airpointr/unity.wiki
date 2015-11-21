@@ -3,6 +3,7 @@
   * [No VR](https://github.com/airpointr/unity/wiki/No-Virtual-Reality)
   * [GearVR](https://github.com/airpointr/unity/wiki/GearVR)
   * [Google Cardboard](https://github.com/airpointr/unity/wiki/Google-Cardboard)
+* [Script Properties](https://github.com/airpointr/unity/wiki/AirPointr-Script-Properties)
 * [Prefabs](https://github.com/airpointr/unity/wiki/Prefabs)
 * [In-Editor Support](https://github.com/airpointr/unity/wiki/InEditor-Support)
 * [API](https://github.com/airpointr/unity/wiki/API)
