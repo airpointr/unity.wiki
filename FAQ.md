@@ -1,6 +1,6 @@
 ## How to enable AirPointr in the Unity Editor
 
-AirPointr supports In-Editor usage only for the OpenGL Unity Runtime. Please refer to [Editor Support](https://github.com/airpointr/unity/wiki/EditorSupport) how to enable In-Editor support on your platform.
+AirPointr supports In-Editor usage only for the OpenGL Unity Runtime. Please refer to [Editor Support](https://github.com/airpointr/unity/wiki/InEditor-Support) how to enable In-Editor support on your platform.
 
 ## SAMSUNG runs great, X has a lower performance
 
