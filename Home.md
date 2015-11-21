@@ -1,4 +1,4 @@
-## AirPointr - touchless gesture control using the camera of your devce.
+## AirPointr - touchless gesture control using the camera of your device.
 
 AirPointr is the perfect solution to add interactivity to your Virtual Reality projects. This asset uses the back-facing camera of your mobile device to track hand motion. The hand motion is transformed to pointer input in Unity. Just extend your input system with touchless hand input and give your users a more immersive experience. 
 
