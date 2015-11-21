@@ -1,6 +1,6 @@
 [**Unity Asset**](https://github.com/airpointr/unity/wiki/Home)
 * [Video Tutorials](https://github.com/airpointr/unity/wiki/Video-Tutorials)
-  * [Unity no VR](https://github.com/airpointr/unity/wiki/Unity-No-Virtual-Reality)
+  * [No VR](https://github.com/airpointr/unity/wiki/Unity-No-Virtual-Reality)
   * [GearVR](https://github.com/airpointr/unity/wiki/GearVR)
   * [Cardboard](https://github.com/airpointr/unity/wiki/Cardboard)
 * [Prefabs](https://github.com/airpointr/unity/wiki/Prefabs)
