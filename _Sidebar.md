@@ -7,6 +7,7 @@
 * [In-Editor Support](https://github.com/airpointr/unity/wiki/InEditor-Support)
 * [API](https://github.com/airpointr/unity/wiki/API)
 * [Camera Preview](https://github.com/airpointr/unity/wiki/Live-Preview-Texture)
+* [Android Camera](https://github.com/airpointr/unity/wiki/Android-Camera)
 * [FAQ](https://github.com/airpointr/unity/wiki/FAQ)
 * [License](https://github.com/airpointr/unity/wiki/EULA)
 * [AirPointr Pro](https://github.com/airpointr/unity/wiki/AirPointr-Pro)
