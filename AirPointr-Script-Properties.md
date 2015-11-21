@@ -1,4 +1,4 @@
-The following properties will be shown in the Unity Editor as part of the AirPointr GameObject (use the AirPointr Prefab to include it into your project). Please note that these values will only be used during Initialization-phase, any changes to these values during the application life-cycle will have no effect. Please have a look at the SDK how to change certain options during the runtime.
+The following properties will be shown in the Unity Editor as part of the AirPointr GameObject (use the AirPointr Prefab to include it into your project). Please note that these values will only be used during Initialization-phase, any changes to these values during the application life-cycle will have no effect. Please have a look at the [API](http://airpointr.github.io/unity/doxygen) how to change attributes during the runtime.
 
 <p align="center">
   <img width="500" alt="AirPointr Unity Properties" src="http://airpointr.github.io/unity/wiki/unity_menu.png"/>
