@@ -8,7 +8,7 @@ The following properties will be shown in the Unity Editor as part of the AirPoi
 
 **Pointer**: Enable or disable real-time pointer detection. Disabling the pointer reduces CPU load but all pointer related gestures such as “circle” are disabled too.
 
-**Smooth Pointer**: The pointer is updated at a lower frequency than the application itself. This option enables smoothing of the pointer position.
+**Pointer Smoothing**: The pointer is updated at a lower frequency than the application itself. This option enables smoothing of the pointer position.
 
 **Pointer Border**: Clamp the pointer using a border. When entering the border-area, your application can tell the use that he is about to leave the field-of-view of the camera.
 
