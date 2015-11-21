@@ -1,4 +1,4 @@
-The AirPointr Unity Asset is licensed under the [Unity Asset Store End User License Agreement](http://unity3d.com/legal/as_terms) with an additional Appendix regarding the acquisition of the AirPointr Unity Asset. You find a copy of the complete EULA below.
+The AirPointr Unity Asset is licensed under the [Unity Asset Store End User License Agreement](http://unity3d.com/legal/as_terms) with an additional Appendix regarding the acquisition of the AirPointr Unity Asset. You may find a copy of the complete EULA below.
 
 ***
 
