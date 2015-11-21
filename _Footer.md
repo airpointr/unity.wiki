@@ -1,2 +1,0 @@
-***
-AirPointr - Touchless Gesture Control
