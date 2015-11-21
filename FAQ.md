@@ -8,9 +8,9 @@ SAMSUNG devices, expecially the Galaxy phones, provide enhanced camera access. A
 
 ## The pointer tracking does not work reliable
 
-AirPointr uses the rear-facing camera to track motion. Several factors might decrease tracking quality
-- Very fast movement of the hand (scene change detection will lose the hand from one frame to another)
-- Very slow movement of the hand (scene change detection might not be able to distinguish between background and your hand)
-- Low light environments (results in noisy image quality)
+AirPointr uses the rear-facing camera to track motion. Several factors increase tracking quality
+- Steady movement of the hand (scene change detection might lose the hand if you move very fast or too slow)
+- Day-light environments (low-light environments results in noisy image quality)
+- Making a fist with your hand (AirPointr does not care about the pose of your hand, but a fist seems to work most reliable)
 
 
