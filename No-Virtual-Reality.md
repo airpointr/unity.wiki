@@ -1,1 +1,1 @@
-**Please note, you need to start with OpenGL runtime to enable the [In-Editor support](https://github.com/airpointr/unity/wiki/InEditor-Support).**
+**Please note, you need to start with an OpenGL runtime to enable the [In-Editor support](https://github.com/airpointr/unity/wiki/InEditor-Support).**
