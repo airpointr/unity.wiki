@@ -14,7 +14,7 @@ AirPointr provides a Texture2D object (see [AirPointr.CameraTexture](http://airp
 AirPointr.PassthroughEnabled = true;
 ```
 
-## Preview texture without AirPointr
+## Preview texture without gestures
 
 If your application does not need gesture recognition during certain scenarios, you can completely disable gestures recognition for best performance and battery life and only enable the live-preview texture.
 
