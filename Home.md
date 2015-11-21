@@ -6,7 +6,7 @@ AirPointr is the perfect solution to add interactivity to your Virtual Reality p
   <img width="500" alt="Virtual Reality" src="http://airpointr.github.io/unity/wiki/asteroids.gif"/>
 </p>
 
-Accuracy is best with high quality rear-facing cameras. The Asset is available from the [Unity Asset Store](http://u3d.as/m6u). AirPointr works with Cardboard, GearVR and Non-VR projects. Please have a look at the [Video Tutorials](https://github.com/airpointr/unity/wiki/VideoTutorials) how to add touchless input control to your Unity project.
+Accuracy is best with high quality rear-facing cameras. The Asset is available from the [Unity Asset Store](http://u3d.as/m6u). AirPointr works with Cardboard, GearVR and Non-VR projects. Please have a look at the [Video Tutorials](https://github.com/airpointr/unity/wiki/Video-Tutorials) how to add touchless input control to your Unity project.
 
 <p align="center">
   <img width="500" alt="Virtual Reality" src="http://airpointr.github.io/unity/wiki/vr.jpg"/>
