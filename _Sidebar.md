@@ -10,6 +10,5 @@
 * [Live Preview Texture](https://github.com/airpointr/unity/wiki/Live-Preview-Texture)
 * [Scripts](https://github.com/airpointr/unity/wiki/Scripts)
 * [FAQ](https://github.com/airpointr/unity/wiki/FAQ)
-* [Support](https://github.com/airpointr/unity/wiki/Support)
 * [License](https://github.com/airpointr/unity/wiki/EULA)
 * [AirPointr Pro](https://github.com/airpointr/unity/wiki/AirPointrPro)
