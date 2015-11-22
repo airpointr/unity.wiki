@@ -2,7 +2,7 @@
 
 AirPointr supports In-Editor usage only for the OpenGL Unity Runtime. Please refer to [InEditor Support](https://github.com/airpointr/unity/wiki/InEditor-Support) how to enable In-Editor support on your platform.
 
-## SAMSUNG runs great, X has a lower performance
+## Samsung's devices work great, X has a lower performance
 
 SAMSUNG devices, expecially the Galaxy phones, provide enhanced camera access. AirPointr uses these features if they are available during startup. Other manufacturer might not provide these features, therefore performance is lower. For example AirPointr works best with a 60Hz camera preview.
 
