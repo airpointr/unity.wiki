@@ -1,3 +1,15 @@
+## Pointer
+
+The Pointer gesture provides a real-time computer mouse-like input. The pointer event includes the position in X,Y-coordinates.
+
+<p align="center">
+  <img width="500" alt="Virtual Reality" src="http://airpointr.github.io/unity/wiki/asteroids.gif"/>
+</p>
+
+**Use cases**
+- Gaming
+- Interactive with User Interfaces
+
 ## Swipes
 
 The Swipe gesture works in left and right direction. You can increase the recognition rate by reducing the swipe motion speed.
@@ -5,7 +17,6 @@ The Swipe gesture works in left and right direction. You can increase the recogn
 <p align="center">
   <img width="500" alt="Virtual Reality" src="http://airpointr.github.io/unity/wiki/asteroids.gif"/>
 </p>
-
 
 **Use cases**
 - Forward to next item in a list
