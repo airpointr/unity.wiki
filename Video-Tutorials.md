@@ -1,10 +1,13 @@
-## No Virtual Reality
+## Unity applications
 
-[Google Cardboard SDK for Unity](https://developers.google.com/cardboard/unity/)
+AirPointr supports Unity applications for Android. Our [video tutorial](https://developers.google.com/cardboard/unity/) shows how to integrate AirPointr into your existing Unity project.
 
+<p align="center">
+  <a href="https://github.com/airpointr/unity/wiki/Unity"><img width="400" alt="Unity" src="http://airpointr.github.io/unity/wiki/unity_logo.png"/></a>
+</p>
 ## Google Cardboard
 
-AirPointr integrate nicely with existing Prefabs from the Google Cardboard Unity Asset. The [video tutorial](https://github.com/airpointr/unity/wiki/Google-Cardboard) will show you how.
+AirPointr integrate nicely with existing Prefabs from the Google Cardboard Unity Asset. The [video tutorial](https://github.com/airpointr/unity/wiki/Google-Cardboard) will show you how to integrate into the most widely used mobile experience.
 
 <p align="center">
   <a href="https://github.com/airpointr/unity/wiki/Google-Cardboard"><img width="400" alt="Virtual Reality" src="http://airpointr.github.io/unity/wiki/cardboard.jpg"/></a>
@@ -12,7 +15,7 @@ AirPointr integrate nicely with existing Prefabs from the Google Cardboard Unity
 
 ## GearVR
 
-AirPointr supports the most advanced mobile VR platform - GearVR from SAMSUNG powered by Oculus. The [video tutorial](https://github.com/airpointr/unity/wiki/GearVR) shows you how to use AirPointr with your existing GearVR Unity project.
+AirPointr also supports the most advanced mobile VR platform - GearVR from SAMSUNG powered by Oculus. The [video tutorial](https://github.com/airpointr/unity/wiki/GearVR) shows you how to use AirPointr with your existing GearVR Unity project.
 
 <p align="center">
   <a href="https://github.com/airpointr/unity/wiki/Google-Cardboard"><img width="400" alt="Virtual Reality" src="http://airpointr.github.io/unity/wiki/vr.jpg"/></a>
