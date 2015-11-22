@@ -10,7 +10,7 @@ The Unity Asset provides touchless input control for mobile Virtual Reality usin
 | Swipe left/right Gestures | ✓ | ✓ |
 | Lock / Unlock Gesture, Circle Gesture | ✓ | ✓ |
 | Pass-through Camera (live preview of the camera)s | ✓ | ✓ |
-| CPU/Power Usage API | Enable / Disable Individual Gestures |
+| CPU/Power Usage API | Enable / Disable Individual Gestures | Enable / Disable Individual Gestures |
 | Plugin Support (e.g. Wikitude, Vuforia) | - | ✓ |
 | Precision options (higher recognition quality) | - | ✓ |
 | Performance options (higher camera frequency) | - | ✓ |
