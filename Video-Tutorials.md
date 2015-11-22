@@ -15,7 +15,7 @@ AirPointr integrate nicely with existing Prefabs from the Google Cardboard Unity
 
 ## GearVR
 
-AirPointr also supports the most advanced mobile VR platform - GearVR from SAMSUNG powered by Oculus. The [video tutorial](https://github.com/airpointr/unity/wiki/GearVR) shows you how to use AirPointr with your existing GearVR Unity project.
+AirPointr also supports the most advanced mobile VR platform - GearVR from Samsung powered by Oculus. The [video tutorial](https://github.com/airpointr/unity/wiki/GearVR) shows you how to use AirPointr with your existing GearVR Unity project.
 
 <p align="center">
   <a href="https://github.com/airpointr/unity/wiki/GearVR"><img width="400" alt="Virtual Reality" src="http://airpointr.github.io/unity/wiki/vr.jpg"/></a>
