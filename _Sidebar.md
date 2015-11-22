@@ -4,7 +4,7 @@
   * [Unity + Google Cardboard](https://github.com/airpointr/unity/wiki/Google-Cardboard)
   * [Unity + GearVR](https://github.com/airpointr/unity/wiki/GearVR)
 * [Supported Gestures](https://github.com/airpointr/unity/wiki/Gestures)
-* [Properties](https://github.com/airpointr/unity/wiki/AirPointr-Script-Properties)
+* [AirPointr Properties](https://github.com/airpointr/unity/wiki/AirPointr-Script-Properties)
 * [Prefabs](https://github.com/airpointr/unity/wiki/Prefabs)
 * [In-Editor Support](https://github.com/airpointr/unity/wiki/InEditor-Support)
 * [API](https://github.com/airpointr/unity/wiki/API)
