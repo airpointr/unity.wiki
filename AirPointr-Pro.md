@@ -10,7 +10,7 @@ The Unity Asset provides touchless input control for mobile Virtual Reality usin
 <h3><span style="color: #e96656;">Unity VR</span></h2>
 </td>
 <td style="text-align: center !important !important; vertical-align: middle;" width="33%">
-<h3><span style="color: #34d293;">Professional AR &amp; VR</span></h2>
+<h3><span style="color: #34d293;">AirPointr AR &amp; VR</span></h2>
 </td>
 </tr>
 <tr style="background-color: #e6e7e4;">
