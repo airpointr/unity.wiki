@@ -1,3 +1,5 @@
+All gestures are exposed through the [AirPointr API](https://github.com/airpointr/unity/wiki/API). Please make sure that you have enabled each gesture, see [AirPointr Properties](https://github.com/airpointr/unity/wiki/AirPointr-Script-Properties).
+
 ## Pointer
 
 The Pointer gesture provides a real-time computer mouse-like input. The pointer event includes the position in X,Y-coordinates.
