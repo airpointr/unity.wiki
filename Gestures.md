@@ -9,7 +9,7 @@ The Pointer gesture provides a real-time computer mouse-like input. The pointer 
 </p>
 
 **Use cases**
-- Gaming
+- Input for games
 - Interactive with User Interfaces
 
 ## Swipes
