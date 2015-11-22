@@ -24,7 +24,7 @@ The Swipe gesture works in left and right direction. You can increase the recogn
 
 ## Circle
 
-The Circle gestures works clockwise and counter-clockwise. It is based on the pointer traction, therefore the pointer must be enabled to receive circle gestures.
+The Circle gestures works clockwise and counter-clockwise. It is based on the pointer traction, therefore the pointer must be enabled to receive circle gestures. The event structure also includes the angle of the hand relative to the circle.
 
 <p align="center">
   <img width="500" alt="Virtual Reality" src="http://airpointr.github.io/unity/wiki/asteroids.gif"/>
