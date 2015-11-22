@@ -1,4 +1,6 @@
+**Please note, you need to start with an OpenGL runtime to enable the [In-Editor support](https://github.com/airpointr/unity/wiki/InEditor-Support).**
 
+[Unity](https://unity3d.com/) is a cross-platform game engine developed by Unity Technologies and used to develop video games for PC, consoles, mobile devices and websites. Unity comes with the Unity Asset Store as an online marketplace for Unity users to buy and sell project assets - artwork, code systems, audio, etc. - to each other. AirPointr Unity is available on the Unity Asset store to add touchless gestures to your Unity Android project.
 
 <p align="center">
   <a href="http://www.youtube.com/watch?feature=player_embedded&v=f-2MMcnrSdU
