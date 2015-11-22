@@ -17,7 +17,7 @@ The Pointer gesture provides a real-time computer mouse-like input. The pointer 
 The Swipe gesture works in left and right direction. You can increase the recognition rate by reducing the swipe motion speed.
 
 <p align="center">
-  <img width="500" alt="Virtual Reality" src="http://airpointr.github.io/unity/wiki/asteroids.gif"/>
+  <img width="500" alt="Virtual Reality" src="http://airpointr.github.io/unity/wiki/swipe.gif"/>
 </p>
 
 **Use cases**
@@ -29,7 +29,7 @@ The Swipe gesture works in left and right direction. You can increase the recogn
 The Circle gestures works clockwise and counter-clockwise. It is based on the pointer traction, therefore the pointer must be enabled to receive circle gestures. The event structure also includes the angle of the hand relative to the circle.
 
 <p align="center">
-  <img width="500" alt="Virtual Reality" src="http://airpointr.github.io/unity/wiki/asteroids.gif"/>
+  <img width="500" alt="Virtual Reality" src="http://airpointr.github.io/unity/wiki/circle.gif"/>
 </p>
 
 **Use cases**
