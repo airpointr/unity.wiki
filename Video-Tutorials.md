@@ -1,6 +1,6 @@
 ## Unity applications
 
-AirPointr supports Unity applications for Android. Our [video tutorial](https://developers.google.com/cardboard/unity/) shows how to integrate AirPointr into your existing Unity project.
+AirPointr supports Unity applications for Android. Our [video tutorial](https://github.com/airpointr/unity/wiki/Unity-Projects) shows how to integrate AirPointr into your existing Unity project.
 
 <p align="center">
   <a href="https://github.com/airpointr/unity/wiki/Unity"><img width="400" alt="Unity" src="http://airpointr.github.io/unity/wiki/unity_logo.png"/></a>
