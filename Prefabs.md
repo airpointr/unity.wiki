@@ -36,13 +36,13 @@ enables/disables the "RawImage" game object that is attached to this prefab. The
 
 **Pointer Visibility**
 
-*No Control:* this script will not change anything about the Pointers visibility.
+*No Control:* This script will not change anything about the Pointers visibility.
 
-*Visible At Movement:* the pointer is only visible if there is valid pointer data (pointer gets invisible if no fist/object could be tracked).
+*Visible At Movement:* The pointer is only visible if there is valid pointer data (pointer gets invisible if no fist/object could be tracked).
 
-*Color Change:* the pointer chnages its color basing on the presence of valid data (pointer gets dark grey if no fist/object could be tracked).
+*Color Change:* The pointer chnages its color basing on the presence of valid data (pointer gets dark grey if no fist/object could be tracked).
 
-*Invisible:* the pointer image will be invisible at all times. Can be useful if you just want the pointers position without the image (the position can still be read from the "Pointer" objects position).
+*Invisible:* The pointer image will be invisible at all times. Can be useful if you just want the pointers position without the image (the position can still be read from the "Pointer" objects position).
 
 <p align="center">
   <img width="400" alt="ScreenPointer prefab" src="http://airpointr.github.io/unity/wiki/ScreenPointerPrefab.png"/>
