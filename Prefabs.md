@@ -8,7 +8,7 @@ The AirPointr prefab contains a simple game object that holds the [AirPointr](ht
 ## ScreenPointer
 The ScreenPointer prefab contains most of the components you need to get the AirPointr functionality on screen.
 This prefab is for Editor Mode and GearVR, if you use Cardboard, please use the CardboardScreenPointer prefab.
-The root object is a Canvas, therefore is is intended as UI element. 
+The root object is a Canvas, therefore it is intended as UI element. 
 <p align="center">
   <img width="500" alt="ScreenPointer script" src="http://airpointr.github.io/unity/wiki/ScreenPointerPrefab_Script.png"/>
 </p>
