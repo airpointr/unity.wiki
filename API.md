@@ -22,8 +22,8 @@ public class Startup : MonoBehaviour
 			}
 
 			// Access swipe gestures
-			bool swipeLeft = AirPointr.Input.leftSwipe;
-			bool swipeRight = AirPointr.Input.rightSwipe;
+			bool swipeLeft = AirPointr.Input.isLeftSwipe;
+			bool swipeRight = AirPointr.Input.isRightSwipe;
 
 			// Get the live-camera image
 			Texture2D liveCameraPreview = AirPointr.CameraTexture;
