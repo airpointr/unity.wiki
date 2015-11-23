@@ -18,7 +18,7 @@ The ScreenPointer script prevents a few properties:
 enables/disables the "Activation" game object that is attached to this prefab. With Activation enabled, you have to enable the pointer with a [Circle](https://github.com/airpointr/unity/wiki/Gestures#circle) and disable it by using the lock symbols (you will see them in the upper corners of your screen when you use the prefab).
 
 **Passthrough Texture**
-enables/disables the "RawImage" game object that is attached to this prefab. The RawImage object is a Canvas itself and has a Passthrough script to render the camera image onto its RawImage component. It also contains a text output for frames and events per second, which can be activated/deactivated at the Passthrough script in Editor.
+enables/disables the "RawImage" game object that is attached to this prefab. The RawImage object is a canvas itself and has a Passthrough script to render the camera image onto its RawImage component. It also contains a text output for frames and events per second, which can be activated/deactivated at the Passthrough script in the Editor.
 
 **Projection Mode** 
 
