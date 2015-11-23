@@ -5,7 +5,7 @@ The Unity Asset provides touchless input control for mobile Virtual Reality usin
 |         | Unity VR           | AirPointr Pro  |
 |:-------------|:-------------:| :-------------:|
 | Unity Support for mobile VR | ✓ | ✓ |
-| Android Smartphones / Tablets / Smartglasses / Augmented Reality | - | ✓ |
+| Android Tablets / Smartglasses / Augmented Reality | - | ✓ |
 | Real-time Pointer Input | ✓ | ✓ |
 | Swipe left/right Gestures | ✓ | ✓ |
 | Lock / Unlock Gesture, Circle Gesture | ✓ | ✓ |
