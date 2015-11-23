@@ -13,4 +13,10 @@ AirPointr uses the rear-facing camera to track motion. Several factors increase 
 - Day-light environments (low-light environments results in noisy image quality)
 - Making a fist with your hand (AirPointr does not care about the pose of your hand, but a fist seems to work most reliable)
 
+## In-Editor mode seems to break when using -force-opengl
+
+**Please make sure you are running the latest GPU driver.**
+
+On Windows DirectX/Direct3D is the default runtime to display 3D content. Most GPU vendors provide good OpenGL support, but especially Intel GPUs seem to have problems when using OpenGL.
+
 
