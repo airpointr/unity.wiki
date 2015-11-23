@@ -45,7 +45,7 @@ enables/disables the "RawImage" game object that is attached to this prefab. The
 *Invisible:* the pointer image will be invisible at all times. Can be useful if you just want the pointers position without the image (the position can still be read from the "Pointer" objects position).
 
 <p align="center">
-  <img width="500" alt="ScreenPointer prefab" src="http://airpointr.github.io/unity/wiki/ScreenPointerPrefab.png"/>
+  <img width="400" alt="ScreenPointer prefab" src="http://airpointr.github.io/unity/wiki/ScreenPointerPrefab.png"/>
 </p>
 Between the root and the Objects, there is a "ScalingCanvas", allowing you to change the canvases size. This will change the size of every component of the prefab. If you add UI elements, its suggested to add them as children of the "ScalingCanvas" for compytibility with different scaling.
 
@@ -56,6 +56,6 @@ A small world space rendered version of the ScreenPointer prefab.
 A heavy version of the ScreenPointer prefab which contains literally 2 running versions of the ScreenPointer prefab. Like in the ScreenPointer prefab, the root object holds the ScreenPointer script which controls every underlying object.
 To use Cardboard with this prefab you have to set the Render Camera for "CanvasLeft" and "CanvasRight" to the left/right camera of the Cardboard camera rig you use (Render Mode has to be set to Camera Space). 
 <p align="center">
-  <img width="500" alt="Virtual Reality" src="http://airpointr.github.io/unity/wiki/CardboardScreenPointerPrefab.png"/>
+  <img width="400" alt="Virtual Reality" src="http://airpointr.github.io/unity/wiki/CardboardScreenPointerPrefab.png"/>
 </p>
 
