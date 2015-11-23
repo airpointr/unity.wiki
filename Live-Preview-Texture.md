@@ -24,14 +24,3 @@ If your application does not need gesture recognition during certain scenarios, 
 // get the live-camera texture
 Texture2D liveCameraPreview = AirPointr.CameraTexture;
 ```
-
-## Access the Android camera and stop the live-preview
-
-**Please note: Any changes to the AirPointr.CameraHandle will/might break the gesture recognition.**
-
-````c#
-// access the handle (may be null)
-access AndroidJavaObject androidCamera = AirPointr.CameraHandle;
-// stop the camera preview (no more frames)
-androidCamera.Call("stopPreview");
-```
