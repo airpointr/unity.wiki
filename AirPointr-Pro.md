@@ -14,4 +14,4 @@ The Unity Asset provides touchless input control for mobile Virtual Reality usin
 | Plugin Support (e.g. Wikitude, Vuforia) | - | ✓ |
 | Precision options (higher recognition quality) | - | ✓ |
 | Performance options (higher camera frequency) | - | ✓ |
-| Support | Community | Community / Email |
+| Support | [Community](https://github.com/airpointr/unity/issues) | Community / Email |
