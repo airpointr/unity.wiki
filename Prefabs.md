@@ -3,7 +3,9 @@
 </p>
 
 ## AirPointr
-
+<p align="center">
+  <img width="500" alt="AirPointr Prefab" src="http://airpointr.github.io/unity/wiki/AirPointrPrefab.png"/>
+</p>
 ## CardboardScreenPointer
 
 ## ScreenPointer
