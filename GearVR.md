@@ -5,7 +5,6 @@
 Please note, a [signature file](https://developer.oculus.com/osig) is required to develop GearVR applications. For more information, see [Application Signing](https://developer.oculus.com/documentation/mobilesdk/latest/concepts/mobile-submission-sig-file/). Unity already includes support for the GearVR, therefore you only have to check the ["Virtual Reality Supported"](http://docs.unity3d.com/Manual/VROverview.html) checkbox.
 
 <p align="center">
-  <a href="http://www.youtube.com/watch?feature=player_embedded&v=f-2MMcnrSdU
-" target="_blank"><img src="http://img.youtube.com/vi/f-2MMcnrSdU/0.jpg" 
-alt="Unity + Cardboard" width="500" border="10" /></a>
+  <a href="https://youtu.be/iEa0q8gUx18" target="_blank"><img src="http://img.youtube.com/vi/iEa0q8gUx18/0.jpg" 
+alt="Unity + GearVR" width="500" border="10" /></a>
 </p>
