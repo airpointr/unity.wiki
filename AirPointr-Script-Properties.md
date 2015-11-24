@@ -12,6 +12,8 @@ The following properties will be shown in the Unity Editor as part of the AirPoi
 
 **Pointer Border**: Clamp the pointer using a border. When entering the border-area, your application can tell the user that he is about to leave the field-of-view of the camera.
 
+**Pointer Circle**: A circle option recognizes gesture circles. The circle event includes the current angle, 8-segments, number of turns and rotation direction.
+
 **Swipe Left/Right**: Enable or disable Swipes in Left/Right direction. These gestures do not need to have the "Pointer" option to be enabled.
 
 **Camera Passthrough**: The camera preview image is copied using a shader to a Texture2D.
