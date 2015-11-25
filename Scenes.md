@@ -1,4 +1,3 @@
-## Demos:
 
 ## PointrDemo
 Demo scene containing just the ScreenPointer prefab and the AirPointr prefab.
