@@ -1,0 +1,11 @@
+## Android Device
+ * Android Smartphones
+ * Android 4.0, Ice Cream Sandwich, API 14
+ * ARM v7a CPU
+ * OpenGL ES 2.0 and OpenGL ES 3.0 are supported
+ * A rear facing camera that can operate at 20 Hz at 1280x720 resolution
+
+## In-Editor Support (experimental)
+ * Unity 5, 64bit
+ * A webcam or camera with usb interface.
+ * Windows: Unity has to be started in OpenGL mode (start Unity with the -force-opengl flag).
