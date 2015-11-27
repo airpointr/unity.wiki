@@ -4,7 +4,7 @@
 
 APPENDIX TO THE ASSET STORE END USER LICENSE AGREEMENT SECTION 1.1 FROM BELOW
 
-1.1.1 This EULA shall apply regardless of whether the AirPointr Asset has been acquired from the Unity Asset Store or by E-Mail.
+1.1.1 This EULA shall apply regardless of whether the AirPointr Asset has been acquired from the Unity Asset Store or from any other distribution.
 
 
 ***
