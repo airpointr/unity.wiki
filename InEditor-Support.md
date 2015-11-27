@@ -1,4 +1,4 @@
-**In-Editor Support is only available on Windows 64bit. Other platforms are coming soon!**
+**In-Editor Support is experimental and not officially supported.**
 
 The In-Editor Support enables you to test gestures within the Unity editor. AirPointr uses the webcam to recognize gestures. Please note that recognition quality depends on the image quality of the webcam (and provided frame-rate). Good results have been archived with the Logitech C525.
 
