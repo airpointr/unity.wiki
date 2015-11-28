@@ -1,5 +1,5 @@
 ## Android Device
- * Android Smartphones
+ * Android Smartphones (GearVR supported devices work best)
  * Android 4.0, Ice Cream Sandwich, API 14
  * ARM v7a CPU
  * OpenGL ES 2.0 and OpenGL ES 3.0 are supported
