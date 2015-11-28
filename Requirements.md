@@ -6,6 +6,6 @@
  * A rear facing camera that can operate at 20 Hz at 1280x720 resolution
 
 ## In-Editor Support (experimental)
- * Unity 5, 64bit
- * A webcam or camera with usb interface.
- * Windows: Unity has to be started in OpenGL mode (start Unity with the -force-opengl flag).
+ * Unity 5, 64bit version only
+ * A Unity supported webcam
+ * Windows: Unity has to be started in OpenGL mode, see [In-Editor Support](https://github.com/airpointr/unity/wiki/InEditor-Support#windows)
