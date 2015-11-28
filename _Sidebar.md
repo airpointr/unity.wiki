@@ -1,4 +1,4 @@
-[**Unity Asset**](https://github.com/airpointr/unity/wiki/Home)
+<h2><a href="https://github.com/airpointr/unity/wiki/Home">AirPointr Unity</a></h2>
 * [Requirements](https://github.com/airpointr/unity/wiki/Requirements)
 * [Video Tutorials](https://github.com/airpointr/unity/wiki/Video-Tutorials)
   * [Unity Projects](https://github.com/airpointr/unity/wiki/Unity-Projects)
