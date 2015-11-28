@@ -2,6 +2,8 @@
 ## PointrDemo
 Demo scene containing just the ScreenPointer prefab and the AirPointr prefab.
 
+**Note: You have to do a Circle-Gesture if Activation is enabled (default) to unlock the pointer.**
+
 <p align="center">
   <img width="500" alt="Virtual Reality" src="http://airpointr.github.io/unity/wiki/pointr_scene.jpg"/>
 </p>
