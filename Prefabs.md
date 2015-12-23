@@ -49,6 +49,10 @@ enables/disables the "RawImage" game object that is attached to this prefab. The
 </p>
 Between the root and the Objects, there is a "ScalingCanvas", allowing you to change the canvases size. This will change the size of every component of the prefab. If you add UI elements, its suggested to add them as children of the "ScalingCanvas" for compytibility with different scaling.
 
+## ScreenPointerQuad
+This Prefab shows the same functionality as ScreenPointer without the use of the UI-Elements of Unity. It is build from
+several instances of the Primitve Object "Quad".
+
 ## WorldSpacePlane
 A small world space rendered version of the ScreenPointer prefab.
 
