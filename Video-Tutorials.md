@@ -14,7 +14,7 @@ AirPointr supports the most advanced mobile VR platform - GearVR from Samsung po
   <a href="https://github.com/airpointr/unity/wiki/GearVR"><img width="400" alt="Virtual Reality" src="http://airpointr.github.io/unity/wiki/vr.jpg"/></a>
 </p>
 
-## Google Cardboard
+## Google Cardboard (Experimental)
 
 On an experimental basis AirPointr works with existing Prefabs from the Google Cardboard Unity Asset. The [video tutorial](https://github.com/airpointr/unity/wiki/Google-Cardboard) will show you how to integrate into the most widely used mobile experience.
 
