@@ -1,9 +1,9 @@
 <h2><a href="https://github.com/airpointr/unity/wiki/Home">AirPointr Unity</a></h2>
 * [Requirements](https://github.com/airpointr/unity/wiki/Requirements)
 * [Video Tutorials](https://github.com/airpointr/unity/wiki/Video-Tutorials)
+  * [Unity + GearVR](https://github.com/airpointr/unity/wiki/GearVR)
   * [Unity Projects](https://github.com/airpointr/unity/wiki/Unity-Projects)
   * [Unity + Google Cardboard](https://github.com/airpointr/unity/wiki/Google-Cardboard-(Experimental))
-  * [Unity + GearVR](https://github.com/airpointr/unity/wiki/GearVR)
 * [Supported Gestures](https://github.com/airpointr/unity/wiki/Gestures)
 * [AirPointr Properties](https://github.com/airpointr/unity/wiki/AirPointr-Script-Properties)
 * [Demo Scenes](https://github.com/airpointr/unity/wiki/Scenes)
