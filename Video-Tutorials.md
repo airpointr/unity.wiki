@@ -6,7 +6,7 @@ AirPointr supports the most advanced mobile VR platform - GearVR from Samsung po
   <a href="https://github.com/airpointr/unity/wiki/GearVR"><img width="400" alt="Virtual Reality" src="http://airpointr.github.io/unity/wiki/vr.jpg"/></a>
 </p>
 
-## Unity applications (experimental)
+## Unity applications (Experimental)
 
 AirPointr supports Unity applications for Android. Our [video tutorial](https://github.com/airpointr/unity/wiki/Unity-Projects) shows how to integrate AirPointr into your existing Unity project.
 
