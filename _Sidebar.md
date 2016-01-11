@@ -2,7 +2,7 @@
 * [Requirements](https://github.com/airpointr/unity/wiki/Requirements)
 * [Video Tutorials](https://github.com/airpointr/unity/wiki/Video-Tutorials)
   * [Unity + GearVR](https://github.com/airpointr/unity/wiki/GearVR)
-  * [Unity + Google Cardboard](https://github.com/airpointr/unity/wiki/Google-Cardboard-(Experimental))
+  * [Unity + Google Cardboard](https://github.com/airpointr/unity/wiki/Google-Cardboard)
   * [Unity + Non VR](https://github.com/airpointr/unity/wiki/Unity-Projects)
 * [Supported Gestures](https://github.com/airpointr/unity/wiki/Gestures)
 * [AirPointr Properties](https://github.com/airpointr/unity/wiki/AirPointr-Script-Properties)
