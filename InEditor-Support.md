@@ -21,3 +21,12 @@ On Windows you need to enable the OpenGL runtime for Unity. Please start Unity w
   <img alt="In-Editor Support" src="http://airpointr.github.io/unity/wiki/editor.png"/>
 </p>
 
+## Enable In-Editor Support for Mac
+
+On a Mac you need to enable the OpenGL 2.0 backend. Under MacOS, you can launch Unity with the OpenGL 2.0 backend from the Terminal by typing:
+<code>
+/Applications/Unity/Unity.app/Contents/MacOS/Unity -force-opengl
+</code>
+
+You may want to create an AppleScript to automate this process, see 
+[MacOS Command Line Script](http://superuser.com/questions/16750/how-can-i-run-an-application-with-command-line-arguments-in-mac-os).
