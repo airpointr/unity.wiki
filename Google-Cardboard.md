@@ -1,4 +1,4 @@
-**Please note, Google Cardboard support is experimental.**
+**Google Cardboard support is experimental.**
 
 **Please note, you need to start with an OpenGL runtime to enable the [In-Editor support](https://github.com/airpointr/unity/wiki/InEditor-Support).**
 
