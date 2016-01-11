@@ -1,5 +1,5 @@
 
-## PointrDemo
+## PointerDemo
 Demo scene containing just the ScreenPointer prefab and the AirPointr prefab.
 
 **Note: You have to do a <a href="https://github.com/airpointr/unity/wiki/Gestures#circle">Circle-Gesture</a> if Activation is enabled (default) to unlock the pointer.**
@@ -13,13 +13,6 @@ Shows a world sphere that can be moved by horizontal swipes.
 
 <p align="center">
   <img width="500" alt="Virtual Reality" src="http://airpointr.github.io/unity/wiki/swipe_scene.jpg"/>
-</p>
-
-## WorldPointrDemo
-Same as the Swipe demo, but uses the ScreenPointer prefab to move the world sphere.
-
-<p align="center">
-  <img width="500" alt="Virtual Reality" src="http://airpointr.github.io/unity/wiki/world_pointr.jpg"/>
 </p>
 
 ## CircleDemo
