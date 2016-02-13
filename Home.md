@@ -1,4 +1,4 @@
-## AirPointr - Touchless Input Control for GearVR
+## AirPointr - Touchless Gesture Control for GearVR
 
 [AirPointr](https://www.airpointr.com/vr) is the perfect solution to add interactivity to your Virtual Reality projects. This asset uses the back-facing camera of your mobile device to track hand motion. The hand motion is transformed to pointer input in Unity. Just extend your input system with touchless hand input and give your users a more immersive experience. 
 
